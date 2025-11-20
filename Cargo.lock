@@ -1119,7 +1119,7 @@ checksum = "fea41bba32d969b513997752735605054bc0dfa92b4c56bf1189f2e174be7a10"
 
 [[package]]
 name = "dolos"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "async-stream",
  "async-trait",
@@ -1154,7 +1154,7 @@ dependencies = [
  "miette",
  "mithril-client",
  "nix",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "paste",
  "protoc-wkt",
  "rayon",
@@ -1182,7 +1182,7 @@ dependencies = [
 
 [[package]]
 name = "dolos-cardano"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "chrono",
  "dolos-core",
@@ -1191,7 +1191,7 @@ dependencies = [
  "itertools 0.14.0",
  "num-bigint",
  "num-rational",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "paste",
  "rayon",
  "self_cell",
@@ -1203,12 +1203,12 @@ dependencies = [
 
 [[package]]
 name = "dolos-core"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "futures-core",
  "hex",
  "itertools 0.13.0",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "proptest",
  "rayon",
  "regex",
@@ -1221,7 +1221,7 @@ dependencies = [
 
 [[package]]
 name = "dolos-minibf"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "axum 0.8.4",
  "bech32 0.11.0",
@@ -1235,7 +1235,7 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "reqwest",
  "serde",
  "serde_json",
@@ -1248,14 +1248,14 @@ dependencies = [
 
 [[package]]
 name = "dolos-redb"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "bincode",
  "dolos-core",
  "dolos-testing",
  "hex",
  "itertools 0.13.0",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "redb",
  "serde",
  "thiserror 2.0.12",
@@ -1268,14 +1268,14 @@ dependencies = [
 
 [[package]]
 name = "dolos-redb3"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "bincode",
  "dolos-core",
  "dolos-testing",
  "hex",
  "itertools 0.13.0",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "redb",
  "serde",
  "thiserror 2.0.12",
@@ -1288,7 +1288,7 @@ dependencies = [
 
 [[package]]
 name = "dolos-test-vectors"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "bb8",
  "bb8-postgres",
@@ -1303,7 +1303,7 @@ dependencies = [
  "itertools 0.13.0",
  "miette",
  "num-rational",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "reqwest",
  "serde",
  "serde_json",
@@ -1318,7 +1318,7 @@ dependencies = [
 
 [[package]]
 name = "dolos-testing"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "dolos-cardano",
  "dolos-core",
@@ -1326,7 +1326,7 @@ dependencies = [
  "dolos-redb3",
  "futures-core",
  "futures-util",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "rand 0.9.1",
  "tokio",
  "tokio-stream",
@@ -1334,7 +1334,7 @@ dependencies = [
 
 [[package]]
 name = "dolos-trp"
-version = "1.0.0-rc.2"
+version = "1.0.0-rc.2-patched"
 dependencies = [
  "base64 0.22.1",
  "bincode",
@@ -1346,7 +1346,7 @@ dependencies = [
  "jsonrpsee",
  "opentelemetry",
  "opentelemetry_sdk",
- "pallas 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "serde",
  "serde_json",
  "thiserror 2.0.12",
@@ -3013,19 +3013,19 @@ dependencies = [
 [[package]]
 name = "pallas"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
- "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-configs 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-configs 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "pallas-hardano",
- "pallas-network 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-txbuilder 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-utxorpc 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-validate 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-network 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-txbuilder 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-utxorpc 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-validate 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
 ]
 
 [[package]]
@@ -3063,15 +3063,15 @@ dependencies = [
 [[package]]
 name = "pallas-addresses"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "base58",
  "bech32 0.9.1",
  "crc",
  "cryptoxide",
  "hex",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "thiserror 1.0.69",
 ]
 
@@ -3102,7 +3102,7 @@ dependencies = [
 [[package]]
 name = "pallas-codec"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "hex",
  "minicbor 0.26.4",
@@ -3129,13 +3129,13 @@ dependencies = [
 [[package]]
 name = "pallas-configs"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "base64 0.22.1",
  "num-rational",
- "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "serde",
  "serde_json",
  "serde_with 3.12.0",
@@ -3173,11 +3173,11 @@ dependencies = [
 [[package]]
 name = "pallas-crypto"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "cryptoxide",
  "hex",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "rand_core 0.9.3",
  "serde",
  "thiserror 1.0.69",
@@ -3186,15 +3186,15 @@ dependencies = [
 [[package]]
 name = "pallas-hardano"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "binary-layout",
  "hex",
- "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-network 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-network 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "serde",
  "serde_json",
  "serde_with 3.12.0",
@@ -3242,13 +3242,13 @@ dependencies = [
 [[package]]
 name = "pallas-network"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "byteorder",
  "hex",
  "itertools 0.13.0",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "rand 0.8.5",
  "socket2 0.5.9",
  "thiserror 1.0.69",
@@ -3288,11 +3288,11 @@ dependencies = [
 [[package]]
 name = "pallas-primitives"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "hex",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "serde",
  "serde_json",
 ]
@@ -3334,14 +3334,14 @@ dependencies = [
 [[package]]
 name = "pallas-traverse"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "hex",
  "itertools 0.13.0",
- "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "paste",
  "serde",
  "thiserror 1.0.69",
@@ -3367,14 +3367,14 @@ dependencies = [
 [[package]]
 name = "pallas-txbuilder"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "hex",
- "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "serde",
  "serde_json",
  "thiserror 1.0.69",
@@ -3398,13 +3398,13 @@ dependencies = [
 [[package]]
 name = "pallas-utxorpc"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-validate 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-validate 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "prost-types 0.13.5",
  "utxorpc-spec 0.17.0",
 ]
@@ -3431,16 +3431,16 @@ dependencies = [
 [[package]]
 name = "pallas-validate"
 version = "1.0.0-alpha.2"
-source = "git+https://github.com/txpipe/pallas.git?rev=df1cd7a#df1cd7ae914e4bac324107f6189b50b8ddecff4f"
+source = "git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62#dc38b62862f40441219bde22bb5c0c836413b8d1"
 dependencies = [
  "chrono",
  "hex",
  "itertools 0.14.0",
- "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-codec 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
- "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/txpipe/pallas.git?rev=df1cd7a)",
+ "pallas-addresses 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-codec 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-crypto 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-primitives 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
+ "pallas-traverse 1.0.0-alpha.2 (git+https://github.com/rodrigomd94/pallas.git?rev=dc38b62)",
  "serde",
  "thiserror 1.0.69",
  "tracing",
@@ -5565,7 +5565,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 [[package]]
 name = "uplc-turbo"
 version = "0.1.0"
-source = "git+https://github.com/txpipe/uplc-turbo.git?rev=bd174b3#bd174b318a69b09d4b67642e60b60cc2be51b087"
+source = "git+https://github.com/rodrigomd94/uplc-turbo?rev=48e045a#48e045ac49511b324b4a5cdd5dd8caa47778eec3"
 dependencies = [
  "blst",
  "bumpalo",
